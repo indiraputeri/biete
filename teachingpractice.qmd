@@ -144,6 +144,8 @@ flowchart TD
 
 ::: {.column width="50%"}
 
+### Elementary : from Educational Problems to Analytical Insights
+
 ```{mermaid}
 flowchart TD
     A["Mathematics Curriculum<br/>and Learning Objectives"]
