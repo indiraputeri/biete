@@ -1,0 +1,195 @@
+---
+title: "Fields of Study of the PGMI Programme"
+subtitle: "Academic Scope and Curriculum Orientation"
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    theme: cosmo
+  pdf:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    geometry:
+      - margin=2.5cm
+    fontsize: 10pt
+---
+
+# Overview
+
+The PGMI (Islamic Elementary School Teacher Education) programme covers ten interconnected fields of study. Together, these fields provide students with knowledge of Islamic education, elementary school subjects, pedagogical competencies, professional teaching skills, and research capabilities.
+
+The curriculum is designed to prepare graduates to become professional elementary school teachers who can integrate Islamic values, national identity, local wisdom, and technology into educational practice.
+
+# Fields of Study
+
+## 1. Islamic Studies and Islamic Education
+
+**Focus:** Developing students' understanding of Islamic teachings and their ability to integrate Islamic values into elementary education.
+
+Courses include:
+
+- Islamic Studies Methodology
+- Islam, Science, and Civilization
+- The Qur'an and Hadith
+- Qur'anic Verses and Hadith on Education
+- Tawhid and Islamic Theology
+- Islamic Ethics and Sufism
+- Fiqh and Usul al-Fiqh
+- Fiqh for MI
+- Islamic Creed and Ethics for MI
+- Arabic Language
+- Qur'an Memorization
+- Islamic Cultural History and Local Culture
+
+## 2. Indonesian Studies, National Identity, and Character Education
+
+**Focus:** Developing students' national identity, citizenship awareness, moral character, and social responsibility.
+
+Courses include:
+
+- Pancasila and Citizenship Education
+- Indonesian Studies
+- Civic Education
+- Basic Concepts of Civic Education for MI/SD
+- Civic Education for MI/SD
+- Character and Spirituality Development
+
+## 3. Basic Sciences, Mathematics, Health, and Physical Education
+
+**Focus:** Providing the subject knowledge required to teach fundamental science, mathematics, health, and physical education at the elementary level.
+
+Courses include:
+
+- Basic Concepts of Natural Science for MI/SD
+- Natural Science for MI/SD
+- Teaching Natural Science for MI/SD
+- Basic Concepts of Mathematics for MI/SD
+- Mathematics for MI/SD
+- Teaching Mathematics for MI/SD
+- Health and Physical Education
+- Physical Education for MI/SD
+
+## 4. Educational Foundations, Pedagogy, and Learner Development
+
+**Focus:** Preparing students to understand educational theories, learner characteristics, and the professional responsibilities of teachers.
+
+Courses include:
+
+- Foundations of Education
+- Philosophy of Education
+- Pedagogy
+- Educational Psychology
+- Learner Development
+- Behaviour Management
+- Inclusive Education
+- The Teaching Profession
+- Professional Ethics
+
+## 5. Curriculum Development, Instructional Design, and Learning Assessment
+
+**Focus:** Developing students' ability to plan, implement, and evaluate effective learning processes.
+
+Courses include:
+
+- Curriculum Studies
+- Curriculum Analysis
+- Instructional Design
+- Instructional Strategies
+- Instructional Media
+- Learning Assessment
+- Learning Evaluation
+
+## 6. Subject-Specific Teaching for MI/SD
+
+**Focus:** Developing practical competencies in teaching different elementary school subjects through appropriate and integrated instructional approaches.
+
+Courses include:
+
+- Teaching Social Studies for MI/SD
+- Teaching Indonesian Language for MI/SD
+- Teaching Civic Education for MI/SD
+- Thematic Teaching
+- Teaching Physical Education for MI/SD
+
+## 7. Languages, Literacy, Communication, and Cultural Studies
+
+**Focus:** Strengthening communication skills, literacy, creativity, cultural awareness, and the use of local wisdom in elementary education.
+
+Courses include:
+
+- Indonesian Language
+- Indonesian Language Skills for MI/SD
+- Indonesian Literature for MI/SD
+- Literacy and Literature
+- English
+- Arabic
+- Public Speaking
+- Basic Concepts of Social Studies for MI/SD
+- Social Studies for MI/SD
+- Social, Cultural, and Arts Studies
+- Arts, Culture, and Crafts Education for MI/SD
+- Music and Dance
+- Educational Tourism
+- Islamic Cultural History and Local Culture
+
+## 8. Educational Management, Entrepreneurship, and Educational Technology
+
+**Focus:** Developing students' ability to manage educational activities, use digital technologies, and create innovative initiatives in education.
+
+Courses include:
+
+- Educational Management
+- Edupreneurship
+- Marketing Management
+- ICT Skills
+- Data Mining
+- Graphic Design
+- Journalism
+- Educational Tourism
+
+## 9. Research, Statistics, and Academic Publication
+
+**Focus:** Developing students' ability to conduct educational research, analyse data, and communicate research findings through academic publications.
+
+Courses include:
+
+- Educational Research Methodology
+- Educational Statistics
+- Classroom Action Research
+- Academic Publication
+- Journalism
+- Undergraduate Thesis
+
+## 10. Professional Practice and Community Engagement
+
+**Focus:** Providing practical experience and opportunities for students to apply their academic and pedagogical knowledge in real educational and community settings.
+
+Activities and courses include:
+
+- Microteaching
+- Integrated Learning
+- Field Teaching Practice (PPL)
+- Participatory Community Service (KKP)
+- School Observation
+
+# Overall Academic Orientation
+
+The ten fields of study are interconnected and contribute to the development of graduates with the following competencies.
+
+| Competency Area | Expected Graduate Competency |
+|:---|:---|
+| Islamic Knowledge | Understanding Islamic teachings and integrating Islamic values into elementary education. |
+| Subject Knowledge | Mastering fundamental knowledge of mathematics, science, languages, social studies, and other elementary school subjects. |
+| Pedagogical Competence | Understanding learners and designing, implementing, and evaluating effective learning activities. |
+| Professional Competence | Demonstrating professional ethics, teaching skills, and classroom management abilities. |
+| Research Competence | Conducting educational research, analysing data, and producing academic publications. |
+| Digital Competence | Using educational technology and digital tools to support teaching and educational innovation. |
+| Social and Cultural Competence | Appreciating national identity, local wisdom, cultural diversity, and community needs. |
+
+# Summary
+
+The PGMI programme combines Islamic studies, elementary subject knowledge, pedagogical preparation, professional practice, and research. This integrated approach aims to prepare graduates to become competent and professional teachers who can teach in Islamic elementary schools (Madrasah Ibtidaiyah) as well as general elementary schools (Sekolah Dasar).
+
+The programme emphasises the integration of Islamic values, national identity, local wisdom, and advances in science and technology in elementary education.

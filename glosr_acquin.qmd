@@ -1,0 +1,174 @@
+---
+title: "Glosarium Istilah untuk Asesmen ACQUIN"
+format: pdf
+fontsize: 10pt
+editor: visual
+---
+
+Dokumen ini memuat padanan istilah akademik dan penjaminan mutu dalam Bahasa Indonesia dan Bahasa Inggris yang umum digunakan dalam diskusi asesmen program studi. Istilah Bahasa Inggris menggunakan terminologi akademik yang lazim dalam konteks pendidikan tinggi.
+
+## 1. Curriculum and Learning Outcomes
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| PGMI | Bachelor of Islamic Elementary Teacher Education (BIETE) | - |
+| Capaian Pembelajaran Lulusan (CPL) | Programme Learning Outcomes (PLOs) | Capaian pembelajaran pada tingkat program studi. |
+| Capaian Pembelajaran Mata Kuliah (CPMK) | Course Learning Outcomes (CLOs) | Capaian pembelajaran pada tingkat mata kuliah. |
+| Sub-CPMK | Specific Course Learning Outcomes / Session Learning Outcomes | Capaian pembelajaran spesifik pada bagian atau sesi perkuliahan. |
+| Pendidikan Berbasis Capaian | Outcome-Based Education (OBE) | Pendekatan pendidikan yang berorientasi pada ketercapaian hasil belajar. |
+| Rencana Pembelajaran Semester (RPS) | Semester Learning Plan / Course Syllabus | Dokumen perencanaan pembelajaran suatu mata kuliah. |
+| Profil Lulusan | Graduate Profile | Peran atau profil profesional yang diharapkan dari lulusan. |
+| Pemetaan CPL | PLO Mapping | Pemetaan kontribusi mata kuliah terhadap CPL program studi. |
+| Kurikulum | Curriculum | Keseluruhan rancangan pembelajaran program studi. |
+| Peninjauan Kurikulum | Curriculum Review | Proses evaluasi dan peninjauan kurikulum. |
+| Mata Kuliah | Course | Unit pembelajaran dalam kurikulum. |
+| Struktur Kurikulum | Curriculum Structure | Susunan mata kuliah dan distribusi kredit dalam kurikulum. |
+| Beban Studi | Study Load | Total beban pembelajaran yang harus ditempuh mahasiswa. |
+
+## 2. Teaching, Learning and Assessment
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| Pembelajaran Berpusat pada Mahasiswa | Student-Centred Learning (SCL) | Pendekatan pembelajaran yang menempatkan mahasiswa sebagai pusat proses pembelajaran. |
+| Pembelajaran Berbasis Masalah | Problem-Based Learning (PBL) | Pembelajaran melalui penyelesaian masalah. |
+| Pembelajaran Berbasis Proyek | Project-Based Learning (PjBL) | Pembelajaran melalui pelaksanaan proyek. |
+| Pembelajaran Berbasis Kasus | Case-Based Learning (CBL) | Pembelajaran melalui analisis dan penyelesaian kasus. |
+| Pembelajaran Campuran | Blended Learning | Kombinasi pembelajaran tatap muka dan daring. |
+| Penilaian Formatif | Formative Assessment | Penilaian selama proses pembelajaran untuk memberikan umpan balik. |
+| Penilaian Sumatif | Summative Assessment | Penilaian untuk mengukur capaian pada akhir unit atau periode pembelajaran. |
+| Penilaian Autentik | Authentic Assessment | Penilaian melalui tugas atau kinerja yang mencerminkan penerapan kompetensi. |
+| Rubrik Penilaian | Assessment Rubric | Kriteria dan tingkat kinerja yang digunakan dalam penilaian. |
+| Umpan Balik | Feedback | Informasi mengenai kualitas hasil belajar dan aspek yang perlu diperbaiki. |
+| Ketercapaian CPL | Achievement of PLOs | Tingkat ketercapaian hasil pembelajaran program studi. |
+| Metode Pembelajaran | Teaching and Learning Methods | Metode yang digunakan dalam pelaksanaan pembelajaran. |
+| Evaluasi Pembelajaran | Learning Evaluation | Proses evaluasi terhadap pelaksanaan dan hasil pembelajaran. |
+
+## 3. Programme Management and Academic Staff
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| Program Studi | Study Programme | Unit akademik penyelenggara suatu program pendidikan. |
+| Ketua Program Studi | Head of Study Programme | Pimpinan program studi. |
+| Dosen | Lecturer / Academic Staff | Tenaga akademik yang melaksanakan pendidikan, penelitian, dan pengabdian kepada masyarakat. |
+| Dosen Pembimbing Akademik (DPA) | Academic Advisor | Dosen yang membimbing perkembangan akademik mahasiswa. |
+| Tenaga Kependidikan | Administrative Staff / Professional Services Staff | Staf yang mendukung layanan dan administrasi akademik. |
+| Pemangku Kepentingan | Stakeholders | Pihak internal dan eksternal yang berkepentingan dengan program studi. |
+| Profil Dosen | Academic Staff Profile | Informasi mengenai kualifikasi, bidang keahlian, dan pengalaman dosen. |
+| Kerja Sama | Cooperation / Collaboration | Hubungan kerja sama dengan institusi atau pihak eksternal. |
+| Evaluasi Kinerja Dosen | Lecturer Performance Evaluation | Evaluasi terhadap kinerja dosen dalam pelaksanaan tugas akademik. |
+
+## 4. Teaching Practicum and MBKM
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| Praktik Pengalaman Lapangan (PPL) | Teaching Practicum / School Field Experience | Praktik pengalaman mengajar di sekolah atau madrasah. |
+| Guru Pamong | Cooperating Teacher / Mentor Teacher | Guru di sekolah mitra yang membimbing mahasiswa praktikan. |
+| Dosen Pembimbing Lapangan (DPL) | University Field Supervisor | Dosen yang membimbing mahasiswa selama kegiatan praktik lapangan. |
+| Asistensi Mengajar | Teaching Assistance | Kegiatan membantu proses pembelajaran di satuan pendidikan. |
+| MBKM | Independent Learning–Independent Campus Programme | Istilah kebijakan nasional yang dapat tetap digunakan sebagai MBKM dalam konteks Indonesia. |
+| Rekognisi SKS | Credit Recognition | Pengakuan kegiatan pembelajaran atau pengalaman belajar sebagai kredit akademik. |
+| Sekolah Mitra | Partner School | Sekolah atau madrasah yang bekerja sama dengan program studi. |
+| Praktik Mengajar | Teaching Practice | Kegiatan praktik pelaksanaan pembelajaran oleh mahasiswa. |
+| Supervisi Praktik | Practicum Supervision | Pemantauan dan pembimbingan selama kegiatan praktik. |
+
+## 5. Quality Assurance and Continuous Improvement
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| Penjaminan Mutu | Quality Assurance (QA) | Sistem untuk menjaga dan meningkatkan mutu pendidikan. |
+| Sistem Penjaminan Mutu Internal (SPMI) | Internal Quality Assurance System (IQAS) | Sistem penjaminan mutu internal perguruan tinggi. |
+| Sistem Penjaminan Mutu Eksternal (SPME) | External Quality Assurance System (EQAS) | Penjaminan mutu melalui evaluasi atau akreditasi eksternal. |
+| Audit Mutu Internal (AMI) | Internal Quality Audit (IQA) | Audit terhadap pelaksanaan standar mutu internal. |
+| Evaluasi Diri | Self-Evaluation | Evaluasi kondisi dan kinerja program studi berdasarkan bukti. |
+| PPEPP | Establishing, Implementing, Evaluating, Controlling and Improving | Siklus penetapan, pelaksanaan, evaluasi, pengendalian, dan peningkatan standar. |
+| Rapat Tinjauan Manajemen (RTM) | Management Review Meeting | Pertemuan untuk membahas hasil evaluasi dan tindak lanjut peningkatan mutu. |
+| Rencana Tindak Lanjut (RTL) | Follow-up Action Plan | Rencana tindakan berdasarkan temuan atau hasil evaluasi. |
+| Evaluasi Dosen oleh Mahasiswa (EDOM) | Student Evaluation of Teaching | Evaluasi mahasiswa terhadap proses pembelajaran atau kinerja pengajaran. |
+| Perbaikan Berkelanjutan | Continuous Improvement | Upaya peningkatan mutu secara sistematis dan berkelanjutan. |
+| Bukti Pendukung | Supporting Evidence | Dokumen atau data yang mendukung klaim dan pelaksanaan kegiatan. |
+| Unit Penjaminan Mutu | Quality Assurance Unit | Unit yang menjalankan fungsi penjaminan mutu. |
+| Standar Mutu | Quality Standards | Kriteria atau ketentuan yang menjadi acuan penyelenggaraan pendidikan. |
+| Monitoring dan Evaluasi | Monitoring and Evaluation (M&E) | Proses pemantauan dan evaluasi pelaksanaan kegiatan. |
+
+## 6. Student Services and Graduate Outcomes
+
+| Istilah Indonesia | Istilah Bahasa Inggris | Keterangan |
+|:---|:---|:---|
+| Layanan Kemahasiswaan | Student Support Services | Layanan akademik dan nonakademik untuk mendukung mahasiswa. |
+| Penerimaan Mahasiswa Baru | Student Admission | Proses penerimaan mahasiswa baru. |
+| Transkrip Akademik | Academic Transcript | Dokumen resmi yang memuat rekam hasil studi mahasiswa. |
+| Indeks Prestasi Kumulatif (IPK) | Cumulative Grade Point Average (CGPA) | Rata-rata capaian akademik kumulatif mahasiswa. |
+| Tracer Study | Graduate Tracer Study | Penelusuran lulusan untuk mengetahui kondisi setelah lulus. |
+| Keterserapan Lulusan | Graduate Employability | Kemampuan dan peluang lulusan untuk memperoleh pekerjaan. |
+| Konseling Mahasiswa | Student Counselling | Layanan konseling bagi mahasiswa. |
+| Alumni | Graduates / Alumni | Lulusan program studi. |
+| Beasiswa | Scholarships | Bantuan pembiayaan pendidikan bagi mahasiswa. |
+| Layanan Perpustakaan | Library Services | Fasilitas dan layanan sumber belajar. |
+| Layanan Kesehatan | Health Services | Fasilitas layanan kesehatan bagi mahasiswa. |
+| Organisasi Kemahasiswaan | Student Organisations | Organisasi yang mendukung pengembangan minat dan kegiatan mahasiswa. |
+
+## 7. Istilah Prioritas untuk Diingat
+
+Tabel berikut memuat istilah yang kemungkinan sering digunakan dalam diskusi asesmen.
+
+| Singkatan | Istilah Bahasa Inggris |
+|:---|:---|
+| CPL | Programme Learning Outcomes (PLOs) |
+| CPMK | Course Learning Outcomes (CLOs) |
+| OBE | Outcome-Based Education |
+| RPS | Semester Learning Plan / Course Syllabus |
+| SCL | Student-Centred Learning |
+| PBL | Problem-Based Learning |
+| PjBL | Project-Based Learning |
+| PPL | Teaching Practicum / School Field Experience |
+| MBKM | Independent Learning–Independent Campus Programme |
+| PPEPP | Establishing, Implementing, Evaluating, Controlling and Improving |
+| AMI | Internal Quality Audit (IQA) |
+| GPM | Quality Assurance Unit |
+| EDOM | Student Evaluation of Teaching |
+| RTM | Management Review Meeting |
+| RTL | Follow-up Action Plan |
+| DPA | Academic Advisor |
+| SKS | Credit Unit / Semester Credit |
+| ECTS | European Credit Transfer and Accumulation System |
+
+## 8. Useful Expressions for Assessment Discussions
+
+| Ungkapan Bahasa Inggris | Makna dalam Bahasa Indonesia |
+|:---|:---|
+| In accordance with ... | Sesuai dengan ... |
+| In line with ... | Sejalan dengan ... |
+| Based on the evaluation results ... | Berdasarkan hasil evaluasi ... |
+| To ensure that ... | Untuk memastikan bahwa ... |
+| To monitor the implementation of ... | Untuk memantau pelaksanaan ... |
+| To evaluate the achievement of ... | Untuk mengevaluasi ketercapaian ... |
+| Continuous improvement | Perbaikan berkelanjutan |
+| Evidence-based approach | Pendekatan berbasis bukti |
+| Stakeholder involvement | Keterlibatan pemangku kepentingan |
+| Learning outcomes are assessed through ... | Capaian pembelajaran dinilai melalui ... |
+| The results are used as a basis for ... | Hasil tersebut digunakan sebagai dasar untuk ... |
+| We regularly review our curriculum ... | Kami secara berkala meninjau kurikulum ... |
+| The programme ensures that ... | Program studi memastikan bahwa ... |
+| Students are provided with ... | Mahasiswa diberikan akses terhadap ... |
+| The feedback is taken into consideration ... | Umpan balik tersebut dipertimbangkan ... |
+
+## 9. Contoh Kalimat dalam Diskusi Asesmen
+
+| Konteks | Contoh Kalimat Bahasa Inggris |
+|:---|:---|
+| Kurikulum | Our curriculum is designed based on the Programme Learning Outcomes. |
+| Pembelajaran | Each course has specific learning outcomes that contribute to the overall programme outcomes. |
+| Penilaian | Students' learning outcomes are assessed through various methods, including assignments, examinations, projects, and presentations. |
+| Evaluasi | We regularly evaluate the implementation of our curriculum and learning processes. |
+| Penjaminan Mutu | The evaluation results are used as a basis for continuous improvement. |
+| Mahasiswa | Students have access to academic advising and various student support services. |
+| PPL | Students undertake teaching practicum in partner schools under the supervision of lecturers and mentor teachers. |
+| Pemangku Kepentingan | We involve lecturers, students, alumni, and external stakeholders in curriculum review. |
+
+## Catatan Penggunaan
+
+- **PLOs** digunakan untuk merujuk pada capaian pembelajaran tingkat program studi, sedangkan **CLOs** digunakan untuk capaian pembelajaran tingkat mata kuliah.
+- Untuk **Sub-CPMK**, istilah *Specific Course Learning Outcomes* atau *Session Learning Outcomes* dapat digunakan sesuai konteks dokumen.
+- Padanan istilah seperti RPS, GPM, dan PPEPP sebaiknya diselaraskan dengan terminologi resmi yang digunakan oleh universitas dan program studi.
+- Dalam komunikasi berbahasa Inggris, gunakan ejaan British English, misalnya *programme*, *centred*, dan *organisation*.
+- Istilah MBKM dapat tetap dipertahankan sebagai MBKM ketika merujuk pada kebijakan nasional Indonesia.

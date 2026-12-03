@@ -1,0 +1,89 @@
+
+\documentclass[tikz,border=5pt]{standalone}
+
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+% Define colours
+\definecolor{softblue}{HTML}{E8EDF8}
+\definecolor{blueborder}{HTML}{6579A5}
+\definecolor{bluetext}{HTML}{24344D}
+
+\definecolor{softgreen}{HTML}{E5F1EB}
+\definecolor{greenborder}{HTML}{648D76}
+\definecolor{greentext}{HTML}{243D31}
+
+\definecolor{softamber}{HTML}{F8EFE0}
+\definecolor{amberborder}{HTML}{B28B4E}
+\definecolor{ambertext}{HTML}{493B25}
+
+\definecolor{arrowcolor}{HTML}{52677F}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    box/.style={
+        rectangle,
+        rounded corners=3pt,
+        minimum width=3.5cm,
+        minimum height=1.5cm,
+        align=center,
+        font=\small,
+        thick
+    },
+    blue/.style={
+        box,
+        draw=blueborder,
+        fill=softblue,
+        text=bluetext
+    },
+    green/.style={
+        box,
+        draw=greenborder,
+        fill=softgreen,
+        text=greentext
+    },
+    amber/.style={
+        box,
+        draw=amberborder,
+        fill=softamber,
+        text=ambertext
+    },
+    arrow/.style={
+        -{Stealth[length=3mm]},
+        thick,
+        draw=arrowcolor
+    }
+]
+
+% Top row
+\node[blue] (plo) at (0,0)
+    {Programme Learning Outcomes\\(PLOs)};
+
+\node[blue] (clo) at (5,0)
+    {Course Learning Outcomes\\(CLOs)};
+
+\node[green] (teaching) at (10,0)
+    {Teaching and Learning\\Activities};
+
+% Bottom row
+\node[green] (experience) at (10,-3)
+    {Student Learning\\Experience};
+
+\node[amber] (assessment) at (5,-3)
+    {Assessment\\Methods};
+
+\node[amber] (achievement) at (0,-3)
+    {Achievement of\\Learning Outcomes};
+
+% Connections
+\draw[arrow] (plo) -- (clo);
+\draw[arrow] (clo) -- (teaching);
+\draw[arrow] (teaching) -- (experience);
+\draw[arrow] (experience) -- (assessment);
+\draw[arrow] (assessment) -- (achievement);
+
+\end{tikzpicture}
+
+\end{document}

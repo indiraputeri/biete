@@ -1,0 +1,459 @@
+---
+title: "Teaching Practice in Elementary Math Learning and Data Mining"
+subtitle: "A BIETE Course Example"
+author:
+  - name: Indira Puteri Kinasih
+    orcid: 0009-0009-6959-6723
+    email: indiraputeri@uinmataram.ac.id
+    affiliations: Universitas Islam Negeri Mataram
+format:
+  ubd-revealjs:
+    output-file: teaching.html
+    self-contained: true
+    chalkboard: false
+    toc: false
+    toc-depth: 1
+    transition: fade
+    auto-stretch: false
+    width: 1250  # 1050
+    height: 760  # 700
+execute:
+  echo: false
+---
+
+## Overview
+
+### Teaching Practice in BIETE
+
+:::: {.columns}
+
+::: {.column width="50%"}
+#### Data Mining
+
+<span class="course-type elective">Elective Course</span>
+
+- **Semester:** 5th/7th
+- **Credit Load:** 2 SKS / 3.2 ECTS
+- **Academic Year:** 2026
+:::
+
+::: {.column width="50%"}
+#### Elementary Mathematics Learning
+
+<span class="course-type compulsory">Compulsory Course</span>
+
+- **Semester:** 4th
+- **Credit Load:** 3 SKS / 4.8 ECTS
+- **Academic Year:** 2026
+:::
+
+::::
+
+*Supporting future elementary school teachers in developing data literacy, mathematical understanding, and analytical thinking.*
+
+## Contribution to Programme Learning Outcomes
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+::: {.callout-note}
+### Elementary Mathematics Learning
+
+**Pedagogical and Subject Competence**
+
+- **(S1)** Ethical and socially responsible practice
+- **(KK1)** Teaching practice and learning assessment
+- **(KK2)** Mathematics content and curriculum development
+- **(P1)**: Theoretical foundations of teaching and learning
+- **(P2)**: Theoretical foundations of mathematics and curriculum
+:::
+
+:::
+
+::: {.column width="50%"}
+
+::: {.callout-tip}
+### Data Mining
+
+**Analytical, Research, and Professional Competence**
+
+- **(S2)** Professional responsibility and independence
+- **(KU1)** Critical, systematic, and data-informed thinking
+- **(P3)** Research methodology and scientific communication
+:::
+
+:::
+
+::::
+
+
+## From Learning Outcomes to Assessment
+
+### Constructive Alignment
+
+![](figs/alignment.png){width="100%"}
+
+<small>The course is designed to align intended learning outcomes, learning activities, and assessment methods.</small>
+
+
+## Learning Through Practice {.scrollable}
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Datamining: from Educational Problems to Analytical Insights 
+
+```{mermaid}
+flowchart TD
+    A["Educational Problem<br/>or Research Question"]
+    B["Educational Dataset"]
+    C["Data Preprocessing"]
+    D["Exploratory Data Analysis"]
+    E["Data Mining Techniques"]
+
+    E --> F["Prediction"]
+    E --> G["Clustering"]
+    E --> H["Association Analysis"]
+    E --> I["Text Mining"]
+
+    F --> J["Interpretation of Results"]
+    G --> J
+    H --> J
+    I --> J
+
+    J --> K["Educational Insights"]
+    K --> L["Report and Presentation"]
+
+    A --> B --> C --> D --> E
+
+    style A fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style B fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style C fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style D fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style E fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style J fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style K fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style L fill:#e8edf8,stroke:#6579a5,color:#24344d
+```
+
+<small>Students follow a practical analytical workflow, from identifying an educational problem to communicating findings.</small>
+:::
+
+
+::: {.column width="50%"}
+
+```{mermaid}
+flowchart TD
+    A["Mathematics Curriculum<br/>and Learning Objectives"]
+    B["Analysis of Students' Characteristics<br/>and Prior Knowledge"]
+    C["Selection and Organisation of<br/>Mathematical Concepts"]
+    D["Learning Design and Planning"]
+
+    E["Learning Materials<br/>and Resources"]
+    F["Teaching Strategies<br/>and Learning Models"]
+    G["Learning Media<br/>and Technology"]
+
+    H["Mathematics Learning Activities"]
+
+    I["Concrete Experience"]
+    J["Visual Representation"]
+    K["Abstract Mathematical Thinking"]
+
+    L["Mathematical Reasoning<br/>and Problem Solving"]
+    M["Assessment of Learning"]
+
+    N["Formative Assessment"]
+    O["Summative Assessment"]
+
+    P["Analysis of Students' Understanding"]
+    Q["Feedback and Learning Support"]
+    R["Enrichment or Remedial Activities"]
+    S["Improved Mathematical Understanding"]
+
+    A --> B --> C --> D
+
+    D --> E
+    D --> F
+    D --> G
+
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I
+    H --> J
+    H --> K
+
+    I --> L
+    J --> L
+    K --> L
+
+    L --> M
+    M --> N
+    M --> O
+
+    N --> P
+    O --> P
+
+    P --> Q --> R --> S
+    S -.-> B
+
+    style A fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style B fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style C fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style D fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style E fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style F fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style G fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style H fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style I fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style J fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style K fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style L fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style M fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style P fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style Q fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style R fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style S fill:#e8edf8,stroke:#6579a5,color:#24344d
+```
+
+:::
+
+::::
+
+## How Teaching Is Implemented
+
+### A Combination of Instruction and Active Learning
+
+```{mermaid}
+flowchart TB
+    A["Lecturer Input"]
+
+    A --> B["Conceptual Explanation"]
+    A --> C["Software Demonstration"]
+    A --> D["Educational Case Discussion"]
+
+    B --> E["Student Practice"]
+    C --> E
+    D --> E
+
+    E --> F["Individual Exercises"]
+    E --> G["Collaborative Project"]
+
+    F --> H["Feedback and Guidance"]
+    G --> H
+
+    H --> I["Reflection and Improvement"]
+
+    style A fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style E fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style H fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style I fill:#e8edf8,stroke:#6579a5,color:#24344d
+```
+
+
+## Assessment and Continuous Improvement {.scrollable}
+
+### Evaluating Student Learning
+
+```{mermaid}
+flowchart TD
+    A["Learning Activities"]
+    B["Student Assignments<br/>and Practical Exercises"]
+    C["Mid-Semester Assessment"]
+    D["Projects and Final Assessment"]
+    E["Evaluation of CLO Achievement"]
+    F["Student Feedback"]
+    G["Lecturer Reflection"]
+    H["Teaching Improvement"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> H
+    F --> G
+    G --> H
+    H -.-> A
+
+    style A fill:#e8edf8,stroke:#6579a5,color:#24344d
+    style E fill:#f8efe0,stroke:#b28b4e,color:#493b25
+    style F fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style G fill:#e5f1eb,stroke:#648d76,color:#243d31
+    style H fill:#e8edf8,stroke:#6579a5,color:#24344d
+```
+
+<small>Assessment findings, student feedback, and lecturer reflection inform subsequent improvements in teaching.</small>
+
+
+<!-- ## 2. Intended Learning Outcomes -->
+
+<!-- ### What Should Students Be Able to Do? -->
+
+<!-- By the end of the course, students are expected to: -->
+
+<!-- 1. Explain the concepts, scope, and stages of Data Mining. -->
+<!-- 2. Perform data preprocessing and exploratory data analysis on educational datasets. -->
+<!-- 3. Develop prediction models for simple educational problems. -->
+<!-- 4. Apply clustering techniques to identify student characteristics. -->
+<!-- 5. Analyse relationships between educational variables. -->
+<!-- 6. Extract information from textual data using basic text mining techniques. -->
+<!-- 7. Interpret analytical results and communicate findings through scientific reports. -->
+
+<!-- **Learning progression** -->
+
+<!-- Conceptual understanding → Data preparation → Analytical modelling → Interpretation → Scientific communication -->
+
+<!-- --- -->
+
+<!-- ## 3. Course Content and Learning Progression -->
+
+<!-- ### From Basic Concepts to Practical Applications -->
+
+<!-- | Learning stage | Topics | Educational application | -->
+<!-- |:---|:---|:---| -->
+<!-- | Foundations | Educational Data Mining, KDD, data sources and ethics | Understanding educational data | -->
+<!-- | Data exploration | Preprocessing and EDA | Exploring student records | -->
+<!-- | Prediction | Regression and Decision Trees | Predicting student achievement | -->
+<!-- | Clustering | K-Means | Identifying student learning profiles | -->
+<!-- | Relationship mining | Correlation and Association Rules | Exploring factors related to learning | -->
+<!-- | Text mining | Text preprocessing, sentiment, word frequency | Analysing student reflections | -->
+<!-- | Advanced topics | SNA, Process Mining, Knowledge Tracing | Exploring learning processes | -->
+<!-- | Integration | Mini project | Applying analytical methods to an educational problem | -->
+
+<!-- --- -->
+
+<!-- ## 4. Teaching and Learning Approaches -->
+
+<!-- ### How Do Students Learn? -->
+
+<!-- The course combines conceptual learning with practical and collaborative activities. -->
+
+<!-- | Approach | Examples of implementation | -->
+<!-- |:---|:---| -->
+<!-- | Interactive lectures | Introducing concepts and discussing educational applications | -->
+<!-- | Demonstrations | Showing data processing and analytical procedures | -->
+<!-- | Hands-on practice | Cleaning, exploring, and analysing educational datasets | -->
+<!-- | Case-based discussions | Examining student performance and learning assessment data | -->
+<!-- | Project-Based Learning | Integrating analytical methods in a group mini project | -->
+<!-- | Independent learning | Reading academic articles and exploring additional learning resources | -->
+
+<!-- **Learning tools and resources** -->
+
+<!-- - R and RStudio -->
+<!-- - Microsoft Excel and Google Sheets -->
+<!-- - jamovi -->
+<!-- - Google Docs -->
+<!-- - Learning materials, datasets, and academic articles -->
+
+<!-- --- -->
+
+<!-- ## 5. Examples of Practical Learning Activities -->
+
+<!-- ### Connecting Data Mining with Elementary Education -->
+
+<!-- Students work with educational scenarios rather than studying analytical methods in isolation. -->
+
+<!-- ::: {.incremental} -->
+<!-- - **Student performance:** Exploring assessment scores and attendance records. -->
+<!-- - **Diagnostic assessment:** Identifying patterns in students' learning difficulties. -->
+<!-- - **Literacy and numeracy:** Exploring student assessment data. -->
+<!-- - **Student characteristics:** Using clustering to identify different learning profiles. -->
+<!-- - **Student reflections:** Exploring text data through word frequency and sentiment analysis. -->
+<!-- ::: -->
+
+<!-- These examples provide opportunities to discuss how data analysis can support teachers in understanding students and making informed instructional decisions. -->
+
+<!-- --- -->
+
+<!-- ## 6. Student Assessment -->
+
+<!-- ### How Is Learning Evaluated? -->
+
+<!-- Assessment is distributed across the semester to evaluate conceptual understanding, practical skills, and the ability to apply analytical techniques. -->
+
+<!-- | Assessment component | Weight | -->
+<!-- |:---|---:| -->
+<!-- | Coursework and weekly assessments (Weeks 1–7) | 30% | -->
+<!-- | Mid-Semester Examination | 15% | -->
+<!-- | Coursework and practical assignments (Weeks 9–15) | 40% | -->
+<!-- | Final-Semester Examination | 15% | -->
+<!-- | **Total** | **100%** | -->
+
+<!-- **Assessment methods include:** -->
+
+<!-- - Written quizzes and examinations. -->
+<!-- - Individual assignments. -->
+<!-- - Practical exercises and demonstrations. -->
+<!-- - Analytical tasks and interpretation. -->
+<!-- - Group project reports and presentations. -->
+<!-- - Portfolio-based assessment. -->
+
+<!-- The assessment plan links student performance to the intended learning outcomes through written tests, assignments, practical performance, and project work. -->
+
+<!-- --- -->
+
+<!-- ## 7. Mini Project: Integrating Data Mining Techniques -->
+
+<!-- ### Applying Knowledge to an Educational Problem -->
+
+<!-- In Week 15, students undertake a mini project that integrates the methods introduced throughout the course. -->
+
+<!-- **Expected activities** -->
+
+<!-- 1. Identify an educational problem or research question. -->
+<!-- 2. Select and explore an appropriate dataset. -->
+<!-- 3. Prepare and process the data. -->
+<!-- 4. Apply relevant data mining techniques. -->
+<!-- 5. Interpret the analytical findings. -->
+<!-- 6. Prepare a project report and present the results. -->
+
+<!-- **Expected outputs** -->
+
+<!-- - An analytical report. -->
+<!-- - Data processing and analysis documentation. -->
+<!-- - A group presentation. -->
+
+<!-- **Assessment focus:** Analytical process, appropriate method selection, interpretation, and communication of findings. -->
+
+<!-- --- -->
+
+<!-- ## 8. Academic Responsibility and Continuous Improvement -->
+
+<!-- ### Responsible Use of Educational Data -->
+
+<!-- An important part of the course is introducing students to ethical considerations in educational data analysis. -->
+
+<!-- Students are introduced to: -->
+
+<!-- - Data privacy and confidentiality. -->
+<!-- - Responsible use of student information. -->
+<!-- - Ethical interpretation of analytical findings. -->
+<!-- - Limitations of data-driven conclusions. -->
+
+<!-- ### Continuous Improvement -->
+
+<!-- Teaching and learning can be evaluated through: -->
+
+<!-- - Student performance and assessment results. -->
+<!-- - Student feedback and course evaluation. -->
+<!-- - Lecturer reflection on learning activities. -->
+<!-- - Review of teaching materials and practical exercises. -->
+
+<!-- The findings provide a basis for improving course delivery and supporting the achievement of learning outcomes. -->
+
+<!-- --- -->
+
+<!-- ## Closing -->
+
+<!-- ### Preparing Future Teachers for Data-Informed Education -->
+
+<!-- The Data Mining course provides PGMI students with foundational knowledge and practical experience in educational data analysis. -->
+
+<!-- By combining subject knowledge, digital tools, analytical thinking, and educational applications, the course encourages future teachers to use evidence responsibly in understanding learners and supporting better educational decisions. -->
+
+<!-- **Thank you.** -->
+
+<!-- *Questions and Discussion* -->

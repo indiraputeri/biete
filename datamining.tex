@@ -1,0 +1,113 @@
+\documentclass[tikz,border=8pt]{standalone}
+
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+% Colours
+\definecolor{softblue}{HTML}{E8EDF8}
+\definecolor{blueborder}{HTML}{6579A5}
+\definecolor{bluetext}{HTML}{24344D}
+
+\definecolor{softgreen}{HTML}{E5F1EB}
+\definecolor{greenborder}{HTML}{648D76}
+\definecolor{greentext}{HTML}{243D31}
+
+\definecolor{softamber}{HTML}{F8EFE0}
+\definecolor{amberborder}{HTML}{B28B4E}
+\definecolor{ambertext}{HTML}{493B25}
+
+\definecolor{arrowcolor}{HTML}{52677F}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    node distance=0.65cm and 1.0cm,
+    box/.style={
+        rectangle,
+        rounded corners=3pt,
+        minimum width=3.2cm,
+        minimum height=0.85cm,
+        align=center,
+        font=\small,
+        thick,
+        inner sep=7pt
+    },
+    blue/.style={
+        box,
+        draw=blueborder,
+        fill=softblue,
+        text=bluetext
+    },
+    green/.style={
+        box,
+        draw=greenborder,
+        fill=softgreen,
+        text=greentext
+    },
+    amber/.style={
+        box,
+        draw=amberborder,
+        fill=softamber,
+        text=ambertext
+    },
+    arrow/.style={
+        -{Stealth[length=2.5mm]},
+        thick,
+        draw=arrowcolor
+    }
+]
+
+% Main sequence
+\node[blue] (A) {Educational Problem\\or Research Question};
+
+\node[blue, below=of A] (B) {Educational Dataset};
+
+\node[green, below=of B] (C) {Data Preprocessing};
+
+\node[green, below=of C] (D) {Exploratory Data Analysis};
+
+\node[amber, below=of D] (E) {Data Mining Techniques};
+
+% Four techniques
+\node[amber, below left=1.0cm and 4.0cm of E] (F) {Prediction};
+
+\node[amber, below left=1.0cm and 1.3cm of E] (G) {Clustering};
+
+\node[amber, below right=1.0cm and 1.3cm of E] (H) {Association Analysis};
+
+\node[amber, below right=1.0cm and 4.0cm of E] (I) {Text Mining};
+
+% Interpretation and outcomes
+\node[amber, below=1.2cm of E, yshift=-2.0cm] (J)
+    {Interpretation of Results};
+
+\node[green, below=of J] (K) {Educational Insights};
+
+\node[blue, below=of K] (L) {Report and Presentation};
+
+% Main arrows
+\draw[arrow] (A) -- (B);
+\draw[arrow] (B) -- (C);
+\draw[arrow] (C) -- (D);
+\draw[arrow] (D) -- (E);
+
+% Branching arrows
+\draw[arrow] (E.south) -- ++(0,-0.45) -| (F.north);
+\draw[arrow] (E.south) -- ++(0,-0.45) -| (G.north);
+\draw[arrow] (E.south) -- ++(0,-0.45) -| (H.north);
+\draw[arrow] (E.south) -- ++(0,-0.45) -| (I.north);
+
+% Converging arrows
+\draw[arrow] (F.south) |- (J.west);
+\draw[arrow] (G.south) |- (J.west);
+\draw[arrow] (H.south) |- (J.east);
+\draw[arrow] (I.south) |- (J.east);
+
+% Final sequence
+\draw[arrow] (J) -- (K);
+\draw[arrow] (K) -- (L);
+
+\end{tikzpicture}
+
+\end{document}
