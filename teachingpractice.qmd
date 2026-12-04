@@ -289,6 +289,9 @@ flowchart TD
 
 <small>Assessment findings, student feedback, and lecturer reflection inform subsequent improvements in teaching.</small>
 
+## Example of students work
+
+![](figs/mathlearning.png)
 
 <!-- ## 2. Intended Learning Outcomes -->
 
